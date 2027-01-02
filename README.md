@@ -23,7 +23,7 @@ Get it from Modrinth or CurseForge, which install the dependencies for you.
 | Loader | Minecraft |
 | --- | --- |
 | Fabric | 1.20-1.20.1, 1.21-1.21.1, 1.21.6-1.21.11, 26.1-26.3 |
-| NeoForge | 1.21-1.21.1, 1.21.6-1.21.11 |
+| NeoForge | 1.21-1.21.1, 1.21.6-1.21.11, 26.1-26.3|
 | Forge | 1.20.1 |
 
 Fabric needs Fabric API. e4mc is how friends connect without any setup; if
